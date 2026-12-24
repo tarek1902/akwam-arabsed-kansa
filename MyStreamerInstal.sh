@@ -13,7 +13,7 @@ NC='\033[0m' # No Color
 # Show title
 echo -e "${CYAN}"
 echo "##################################################"
-echo "#    akw-arab-mystrea Installation Script    #"
+echo "#    akw-arab-kansa Installation Script    #"
 echo "#                   Version 00                  #"
 echo "##################################################"
 echo -e "${NC}"
@@ -45,7 +45,7 @@ echo -e "${GREEN}✓ Temporary files cleaned${NC}"
 # Settings
 plugin=akw-arab-mystrea
 version=00
-url=https://raw.githubusercontent.com/tarek1902/akwam-arabsed-mysream/refs/heads/main/akw-arab-mystrea.tar.gz
+url=https://raw.githubusercontent.com/tarek1902/akwam-arabsed-mysream/refs/heads/main/akw-arabsed-Kanasa.tar.gz
 package=/var/volatile/tmp/$plugin-$version.tar.gz
 
 # Download and install
